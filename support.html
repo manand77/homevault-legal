@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeVault - Support</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro', system-ui, sans-serif; color: #333; background: #fff; line-height: 1.7; }
+        .header { background: linear-gradient(135deg, #3870F9, #7A49ED); color: white; padding: 40px 20px; text-align: center; }
+        .header h1 { font-size: 1.8em; }
+        .header p { opacity: 0.8; margin-top: 8px; }
+        .content { max-width: 720px; margin: 0 auto; padding: 40px 20px; }
+        h2 { color: #3870F9; margin: 28px 0 12px; font-size: 1.3em; }
+        p { margin-bottom: 12px; font-size: 0.95em; }
+        .faq { background: #F8F9FA; padding: 20px; border-radius: 12px; margin: 16px 0; }
+        .faq h3 { font-size: 1em; margin-bottom: 8px; }
+        .faq p { color: #555; margin-bottom: 0; }
+        .contact-card { background: linear-gradient(135deg, rgba(56,112,249,0.05), rgba(122,73,237,0.05)); border: 1px solid rgba(56,112,249,0.15); padding: 24px; border-radius: 12px; text-align: center; margin: 30px 0; }
+        .contact-card a { color: #3870F9; font-weight: 600; text-decoration: none; font-size: 1.1em; }
+        footer { text-align: center; padding: 30px; color: #999; font-size: 0.85em; border-top: 1px solid #eee; margin-top: 40px; }
+        footer a { color: #3870F9; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Support</h1>
+        <p>HomeVault - AI Home Maintenance Manager</p>
+    </div>
+    <div class="content">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq">
+            <h3>How do I cancel my subscription?</h3>
+            <p>Open iOS Settings > Apple ID > Subscriptions > HomeVault > Cancel Subscription. Your access continues until the end of the billing period.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How do I request a refund?</h3>
+            <p>Refunds are processed by Apple. Visit reportaproblem.apple.com, sign in with your Apple ID, and select the HomeVault purchase.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Where is my data stored?</h3>
+            <p>All data is stored locally on your device using Apple's SwiftData. If you enable iCloud, data syncs via Apple's CloudKit with end-to-end encryption. We do not maintain external servers with your data.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How does AI receipt scanning work?</h3>
+            <p>When you scan a receipt (Pro feature), the image is sent to Anthropic's Claude API over an encrypted HTTPS connection. The AI extracts product details and returns them. The image is processed in real-time and is not stored on any server after processing.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How do I export my data?</h3>
+            <p>Go to Settings > Export Data. This creates a JSON file with all your homes, appliances, warranties, tasks, costs, and providers that you can share or save.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How do I delete my data?</h3>
+            <p>You can delete individual items within the app. To delete all data, uninstall the app. If you use iCloud sync, also go to iOS Settings > Apple ID > iCloud > Manage Storage > HomeVault to remove cloud data.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Is HomeScore a real home appraisal?</h3>
+            <p>No. HomeScore is a gamification feature that tracks your maintenance habits. It is not a professional home inspection, appraisal, or valuation. See our Terms of Use for full disclaimers.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Can I use HomeVault without a subscription?</h3>
+            <p>Yes. The free tier includes 3 appliances, 3 maintenance tasks per month, 20 document uploads, and basic HomeScore. AI features (receipt scanning, cost estimator, sale report) require Pro.</p>
+        </div>
+
+        <h2>Contact Us</h2>
+
+        <div class="contact-card">
+            <p>Need help? Have feedback?</p>
+            <a href="mailto:support@homevault.app">support@homevault.app</a>
+        </div>
+
+        <p style="color: #999; font-size: 0.85em;">We typically respond within 24-48 hours.</p>
+    </div>
+    <footer>
+        <p>&copy; 2026 HomeVault. All rights reserved.</p>
+        <a href="index.html">Home</a> | <a href="privacy.html">Privacy</a> | <a href="terms.html">Terms</a>
+    </footer>
+</body>
+</html>
